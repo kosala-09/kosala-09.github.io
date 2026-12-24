@@ -1,38 +1,69 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kosala Bandara | Engineering Portfolio</title>
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="#">Kosala Bandara</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="https://github.com/kosala-09" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </nav>
+    </header>
 
-    <h1>Kosala Bandara</h1>
+    <main>
+      <section id="about" class="hero container">
+        <p class="eyebrow">University of Peradeniya</p>
+        <h1>Kosala Bandara</h1>
+        <p class="subtitle">Electrical and Electronic Engineering Undergraduate</p>
+        <p class="lead">
+          Interested in Embedded Systems, Robotics, PCB Design, IoT, and Artificial Intelligence.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Featured Projects</a>
+          <a class="btn ghost" href="https://github.com/kosala-09" target="_blank" rel="noopener">View GitHub</a>
+        </div>
+      </section>
 
-        <h2>Electrical and Electronic Engineering Undergraduate</h2>
-
-            <p>University of Peradeniya</p>
-
-            <p>
-                Interested in Embedded Systems, Robotics,
-                PCB Design, IoT and Artificial Intelligence.
-            </p>
-
+      <section id="projects" class="section container">
         <h2>Featured Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>RF Link 1.0</h3>
+            <p>RF Power Detection System</p>
+          </article>
+          <article class="card">
+            <h3>T-TRACK</h3>
+            <p>Temperature Mapping Device</p>
+          </article>
+          <article class="card">
+            <h3>Robotics &amp; Embedded Systems</h3>
+            <p>Hardware, firmware, and control explorations</p>
+          </article>
+        </div>
+      </section>
 
-            <ul>
-                <li>RF Link 1.0 – RF Power Detection System</li>
-                <li>T-TRACK – Temperature Mapping Device</li>
-                <li>Robotics and Embedded Systems</li>
-            </ul>
-
+      <section id="contact" class="section container">
         <h2>Contact</h2>
-            <p>
-                <a href="https://github.com/kosala-09">
-                GitHub
-                </a>
-            </p>
+        <ul class="artifact-list">
+          <li>
+            <a href="https://github.com/kosala-09" target="_blank" rel="noopener">GitHub</a>
+            <span>github.com/kosala-09</span>
+          </li>
+        </ul>
+      </section>
+    </main>
 
-</body>
+    <footer class="site-footer container">
+      <p>&copy; 2026 Kosala Bandara · Hosted on GitHub Pages</p>
+    </footer>
+  </body>
 </html>
