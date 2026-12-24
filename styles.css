@@ -172,3 +172,11 @@ h1 {
   margin-top: 2rem;
   font-size: 0.9rem;
 }
+
+.subtitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 0 0 0.75rem;
+}
+
